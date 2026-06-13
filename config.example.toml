@@ -1,0 +1,27 @@
+listen = "127.0.0.1:1216"
+workspace = "/path/to/workspace"
+
+refresh_interval = "60s"
+max_open_file_size = 4194304
+max_preview_file_size = 20971520
+follow_symlinks = false
+
+exclude = [
+  ".git",
+  "node_modules",
+  "vendor",
+  "dist",
+  "build",
+  ".idea",
+  ".vscode"
+]
+
+[search]
+max_results = 1000
+max_file_size = 2097152
+concurrency = 4
+case_sensitive = false
+
+[watch]
+enabled = true
+periodic_reconcile = true

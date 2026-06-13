@@ -1,0 +1,77 @@
+# Binaries
+/bin/
+/bin/*
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/litecode
+/litecode.exe
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+*.cov
+coverage.html
+
+# Dependency directories
+node_modules/
+vendor/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Config files with sensitive data
+config.toml
+!config.example.toml
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Build outputs
+/dist/
+/web/dist/
+/dist-*/
+
+# Temp files
+/tmp
+*.tmp
+*.temp
+
+# Frontend build artifacts (除了需要提交的目录结构）
+/web/dist/assets/
+!/web/dist/index.html
+
+# Backup files
+*.bak
+*.backup
+
+# Local development scripts (optional)
+/scripts/*.local.sh
+/scripts/*.local.ps1
+
+# Prompt file (if it's local/temp)
+prompt.md

@@ -1,0 +1,23 @@
+[Unit]
+Description=LiteCode workspace editor
+After=network.target
+
+[Service]
+Type=simple
+User=litecode
+Group=litecode
+WorkingDirectory=/opt/litecode
+ExecStart=/opt/litecode/bin/litecode --config /etc/litecode/config.toml
+Restart=on-failure
+RestartSec=3
+LimitNOFILE=8192
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/srv/workspace
+CapabilityBoundingSet=
+AmbientCapabilities=
+
+[Install]
+WantedBy=multi-user.target
